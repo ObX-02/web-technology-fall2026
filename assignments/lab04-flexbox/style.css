@@ -1,0 +1,49 @@
+/* author: ObX-02 */
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+
+.menu {
+    display: flex;
+    gap: 16px;
+}
+
+.menu-link {
+    display: inline-block;
+    width: 120px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.card {
+    width: 30%;
+    padding: 16px;
+    border: 1px solid #333333;
+}
+
+.link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.badge {
+    position: relative;
+    top: 5px;
+    left: 5px;
+}
+
+  

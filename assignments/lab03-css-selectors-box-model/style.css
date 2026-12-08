@@ -1,0 +1,41 @@
+/* author: ObX-02 */
+
+    
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: tomato;
+    text-align: center;
+}
+
+.tagline {
+    font-size: 18px;
+    text-align: center;
+}
+
+.card {
+    width: 80%;
+    padding: 20px;
+    border: 2px solid #1a5276;
+    margin: 20px auto;
+    background-color: rgb(255, 255, 255);
+}
+
+.note {
+    color: #117a65;
+}
+
+#special {
+    color: rgb(192, 57, 43);
+}
+
+    
+
